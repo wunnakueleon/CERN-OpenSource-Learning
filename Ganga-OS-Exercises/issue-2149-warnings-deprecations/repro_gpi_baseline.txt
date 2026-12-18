@@ -1,0 +1,493 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /opt/anaconda3/envs/ganga311/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/wunna/Desktop/ganga
+configfile: setup.cfg
+plugins: platformdirs-4.16.0, pylint-0.21.0, cov-7.1.0, mock-3.17.0
+collecting ... collected 294 items
+
+ganga/GangaCore/test/GPI/Bugs/TestJIRA1961.py::test_unprepareTrue PASSED [  0%]
+ganga/GangaCore/test/GPI/Bugs/TestJIRA1961.py::test_unprepareFalse PASSED [  0%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah10006.py::TestSavannah10006::test_pass1 PASSED [  1%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah10006.py::TestSavannah10006::test_pass2 PASSED [  1%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah10016.py::TestSavannah10016::test_a_TestJobDirs PASSED [  1%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah10016.py::TestSavannah10016::test_b_RetestJobDirs PASSED [  2%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah10064.py::TestSavannah10064::test_Savannah10064 PASSED [  2%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah13404.py::TestSavannah13404::test_Savannah13404 PASSED [  2%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah13406.py::TestSavannah13406::test_Savannah13406 PASSED [  3%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah13459.py::TestSavannah13459::test_Savannah13459 PASSED [  3%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah13685.py::TestSavannah13685::test_Savannah13685 PASSED [  3%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah13690.py::TestSavannah13690::test_SubmitAndRemoval PASSED [  4%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah13979.py::TestSavannah13979::test_Savannah13979 PASSED [  4%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah14436.py::TestSavannah14436::test_ConfigDefaults PASSED [  4%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah14799.py::TestSavannah14799::test_Savannah14799 PASSED [  5%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah15630.py::TestSavannah15630::test_Savannah15630 PASSED [  5%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah15771.py::TestSavannah15771::test_CondorConfigDefaults PASSED [  5%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah17080.py::TestSavannah17080::test_CondorConfigDefaults PASSED [  6%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah17080.py::TestSavannah17080::test_CondorConfigDefaultsParallel PASSED [  6%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah18215.py::TestSavannah18215::test_Savannah18215 PASSED [  6%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah18272.py::TestSavannah18272::test_Savannah18272 PASSED [  7%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah19059.py::TestSavannah19059::test_Savannah19059 PASSED [  7%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah19123.py::TestSavannah19123::test_Savannah19123 PASSED [  7%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah20545.py::TestSavannah10016::test_a_TestFilePaths PASSED [  8%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah28511.py::TestSavannah28511::test_Savannah28511 PASSED [  8%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah31691.py::TestSavannah31691::test_Savannah31691 PASSED [  8%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah32342.py::TestSavannah32342::test_a_Savannah32342 PASSED [  9%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah32342.py::TestSavannah32342::test_b_Savannah32342 PASSED [  9%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah33303.py::TestSavannah33303::test_Savannah33303 PASSED [  9%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah43249.py::TestSavannah43249::test_Savannah43249 PASSED [ 10%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah44116.py::TestSavannah44116::test_Savannah44116 PASSED [ 10%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah47814.py::TestSavannah47814::test_Savannah47814 PASSED [ 10%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah74531.py::TestSavannah74531::test_Savannah74531 PASSED [ 11%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah76973.py::TestSavannah76973::test_Savannah76973 PASSED [ 11%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah77962.py::TestSavannah77962::test_Savannah77962 PASSED [ 11%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah8009.py::TestSavannah8009::test_Savannah8009 PASSED [ 12%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah8111.py::TestSavannah8111::test_Savannah8111 PASSED [ 12%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah8529.py::TestSavannah8529::test_Savannah8529 PASSED [ 12%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah8534.py::TestSavannah8534::test_Savannah8534 PASSED [ 13%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah87262.py::TestSavannah87262::test_Savannah87262 PASSED [ 13%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah88651.py::TestSavannah88651::test_Savannah88651 PASSED [ 13%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9007.py::TestSavannah9007::test_Savannah9007 PASSED [ 14%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9008.py::TestSavannah9008::test_Savannah9008 PASSED [ 14%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9120.py::TestSavannah9120::test_Savannah9120 PASSED [ 14%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9289.py::TestSavannah9289::test_Savannah9289 PASSED [ 15%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah96158.py::TestSavannah96158::test_Savannah96158 PASSED [ 15%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9713.py::TestSavannah9713::test_a_Savannah9713 PASSED [ 15%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9713.py::TestSavannah9713::test_b_Savannah9713 PASSED [ 16%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9779.py::TestSavannah9779::test_a_CreateJob PASSED [ 16%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9779.py::TestSavannah9779::test_b_ModifyJob PASSED [ 17%]
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9779.py::TestSavannah9779::test_c_CheckJob PASSED [ 17%]
+ganga/GangaCore/test/GPI/Checkers/TestCustomChecker.py::TestCustomChecker::testCustomChecker_badInput PASSED [ 17%]
+ganga/GangaCore/test/GPI/Checkers/TestCustomChecker.py::TestCustomChecker::testCustomChecker_standardCheck PASSED [ 18%]
+ganga/GangaCore/test/GPI/Checkers/TestFileChecker.py::TestFileChecker::testFileChecker_badInput PASSED [ 18%]
+ganga/GangaCore/test/GPI/Checkers/TestFileChecker.py::TestFileChecker::testFileChecker_standardCheck PASSED [ 18%]
+ganga/GangaCore/test/GPI/Config/TestConfig.py::test_config_basic PASSED  [ 19%]
+ganga/GangaCore/test/GPI/Config/TestConfig.py::test_config_hierarchical PASSED [ 19%]
+ganga/GangaCore/test/GPI/Credentials/TestCredentials.py::test_voms_proxy_life_cycle SKIPPED [ 19%]
+ganga/GangaCore/test/GPI/FileTests/TestLocalFileClient.py::TestLocalFileClient::test_a_testClientSideSubmit PASSED [ 20%]
+ganga/GangaCore/test/GPI/FileTests/TestLocalFileClient.py::TestLocalFileClient::test_b_testClientSideComplete PASSED [ 20%]
+ganga/GangaCore/test/GPI/FileTests/TestLocalFileClient.py::TestLocalFileClient::test_c_testCopy PASSED [ 20%]
+ganga/GangaCore/test/GPI/FileTests/TestLocalFileClient.py::TestLocalFileWN::test_a_testClientSideSubmit PASSED [ 21%]
+ganga/GangaCore/test/GPI/FileTests/TestLocalFileClient.py::TestLocalFileWN::test_b_testClientSideComplete PASSED [ 21%]
+ganga/GangaCore/test/GPI/FileTests/TestLocalFileClient.py::TestLocalFileWN::test_c_testCopy PASSED [ 21%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageClient.py::TestMassStorageClient::test_a_testClientSideSubmit PASSED [ 22%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageClient.py::TestMassStorageClient::test_b_testClientSideComplete PASSED [ 22%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageClient.py::TestMassStorageClient::test_c_testCopyJob PASSED [ 22%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageClient.py::TestSharedClient::test_a_testClientSideSubmit PASSED [ 23%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageClient.py::TestSharedClient::test_b_testClientSideComplete PASSED [ 23%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageClient.py::TestSharedClient::test_c_testCopyJob PASSED [ 23%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageGetPut.py::TestMassStorageGetPut::test_a_test_put PASSED [ 24%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageGetPut.py::TestMassStorageGetPut::test_b_test_get PASSED [ 24%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageGetPut.py::TestMassStorageGetPut::test_c_test_copyTo PASSED [ 24%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageGetPut.py::TestSharedFileGetPut::test_a_test_put PASSED [ 25%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageGetPut.py::TestSharedFileGetPut::test_b_test_get PASSED [ 25%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageGetPut.py::TestSharedFileGetPut::test_c_test_copyTo PASSED [ 25%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageInput.py::TestMassStorageClientInput::test_a_testClientInputSubmit PASSED [ 26%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageInput.py::TestMassStorageClientInput::test_b_testClientInputComplete PASSED [ 26%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageInput.py::TestMassStorageWNInput::test_a_testClientInputSubmit PASSED [ 26%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageInput.py::TestMassStorageWNInput::test_b_testClientInputComplete PASSED [ 27%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestMassStorageWN::test_a_Submit PASSED [ 27%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestMassStorageWN::test_b_Completed PASSED [ 27%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestMassStorageWN::test_c_SplitJob PASSED [ 28%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestMassStorageWN::test_d_CompletedSJ PASSED [ 28%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestMassStorageWN::test_e_MultipleFiles PASSED [ 28%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestMassStorageWN::test_f_MultiUpload PASSED [ 29%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestMassStorageWN::test_g_MultipleFiles PASSED [ 29%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestMassStorageWN::test_h_MultiUpload PASSED [ 29%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestSharedWN::test_a_Submit PASSED [ 30%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestSharedWN::test_b_Completed PASSED [ 30%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestSharedWN::test_c_SplitJob PASSED [ 30%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestSharedWN::test_d_CompletedSJ PASSED [ 31%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestSharedWN::test_e_MultipleFiles PASSED [ 31%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestSharedWN::test_f_MultiUpload PASSED [ 31%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestSharedWN::test_g_MultipleFiles PASSED [ 32%]
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py::TestSharedWN::test_h_MultiUpload PASSED [ 32%]
+ganga/GangaCore/test/GPI/FileTests/TestSJIDName.py::TestSJIDName::test_a_jobSubmit PASSED [ 32%]
+ganga/GangaCore/test/GPI/FileTests/TestSJIDName.py::TestSJIDName::test_b_jobResubmit PASSED [ 33%]
+ganga/GangaCore/test/GPI/FileTests/TestSJIDName.py::TestSJIDName::test_c_onlyCreate PASSED [ 33%]
+ganga/GangaCore/test/GPI/FileTests/TestSJIDName.py::TestSJIDName::test_d_loadSubmit PASSED [ 34%]
+ganga/GangaCore/test/GPI/GangaList/TestCopy.py::TestCopy::testCopy PASSED [ 34%]
+ganga/GangaCore/test/GPI/GangaList/TestCopy.py::TestCopy::testDeepCopy PASSED [ 34%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testApp PASSED [ 35%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testAppend PASSED [ 35%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testAppendWrongComponentItem PASSED [ 35%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testBoundMethodPrintsNonSequence PASSED [ 36%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testBoundMethodPrintsSequence PASSED [ 36%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testFullPrintingGPIObjectList PASSED [ 36%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testGet PASSED [ 37%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testGetDefaults PASSED [ 37%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testIAdd PASSED [ 37%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testJobPrint PASSED [ 38%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testPrintingGPIObjectList PASSED [ 38%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testPrintingPlainList PASSED [ 38%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testSetComponent PASSED [ 39%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testSetSimple PASSED [ 39%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testShortCuts PASSED [ 39%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testSimpleSummaryPrint PASSED [ 40%]
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py::TestMutableMethods::testSubjobsSubmit PASSED [ 40%]
+ganga/GangaCore/test/GPI/GangaList/TestNestedLists.py::TestNestedLists::test_a_Add PASSED [ 40%]
+ganga/GangaCore/test/GPI/GangaList/TestNestedLists.py::TestNestedLists::test_b_SetItem PASSED [ 41%]
+ganga/GangaCore/test/GPI/GangaList/TestNestedLists.py::TestNestedLists::test_c_SetSlice PASSED [ 41%]
+ganga/GangaCore/test/GPI/GangaList/TestNestedLists.py::TestNestedLists::test_d_Append PASSED [ 41%]
+ganga/GangaCore/test/GPI/GangaList/TestNestedLists.py::TestNestedLists::test_e_Extend PASSED [ 42%]
+ganga/GangaCore/test/GPI/GangaList/TestNestedLists.py::TestNestedLists::test_f_Insert PASSED [ 42%]
+ganga/GangaCore/test/GPI/Internals/TestRegistry.py::TestRegistry::test_pass1 PASSED [ 42%]
+ganga/GangaCore/test/GPI/Internals/TestRegistry.py::TestRegistry::test_pass2 PASSED [ 43%]
+ganga/GangaCore/test/GPI/Internals/TestRepo.py::TestRepo::test_pass1 PASSED [ 43%]
+ganga/GangaCore/test/GPI/Internals/TestRepo.py::TestRepo::test_pass2 PASSED [ 43%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoading.py::TestLazyLoading::test_a_JobConstruction PASSED [ 44%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoading.py::TestLazyLoading::test_b_JobNotLoaded PASSED [ 44%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoading.py::TestLazyLoading::test_c_JobLoaded PASSED [ 44%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoading.py::TestLazyLoading::test_d_GetNonSchemaAttr PASSED [ 45%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoading.py::TestLazyLoading::test_e_TestJobsSummary PASSED [ 45%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoadingManyJobs.py::TestLazyLoadingManyJobs::test_a_JobConstruction PASSED [ 45%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoadingManyJobs.py::TestLazyLoadingManyJobs::test_b_JobNotLoaded PASSED [ 46%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoadingManyJobs.py::TestLazyLoadingManyJobs::test_c_JobLoaded PASSED [ 46%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoadingManyJobs.py::TestLazyLoadingManyJobs::test_d_JobRemoval PASSED [ 46%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoadingSubjobs.py::TestLazyLoadingSubjobs::test_a_JobConstruction PASSED [ 47%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoadingSubjobs.py::TestLazyLoadingSubjobs::test_b_JobNotLoaded PASSED [ 47%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoadingSubjobs.py::TestLazyLoadingSubjobs::test_c_JobLoaded PASSED [ 47%]
+ganga/GangaCore/test/GPI/Loading/TestLazyLoadingSubjobs.py::TestLazyLoadingSubjobs::test_d_JobRemoval PASSED [ 48%]
+ganga/GangaCore/test/GPI/Mergers/TestCustomMerger.py::TestCustomMerger::testFailJobOnMerge PASSED [ 48%]
+ganga/GangaCore/test/GPI/Mergers/TestCustomMerger.py::TestCustomMerger::testSimpleCustomMerge PASSED [ 48%]
+ganga/GangaCore/test/GPI/Mergers/TestMergeFailures.py::TestMergeFailures::testMergeRemoval PASSED [ 49%]
+ganga/GangaCore/test/GPI/Mergers/TestMergeFailures.py::TestMergeFailures::testMergeThatAlwaysFails PASSED [ 49%]
+ganga/GangaCore/test/GPI/Mergers/TestMergeFailures.py::TestMergeFailures::testMergeThatAlwaysFailsFlagsSet PASSED [ 50%]
+ganga/GangaCore/test/GPI/Mergers/TestMergeFailures.py::TestMergeFailures::testMergeThatAlwaysFailsIgnoreFailed PASSED [ 50%]
+ganga/GangaCore/test/GPI/Mergers/TestMergeFailures.py::TestMergeFailures::testMergeThatAlwaysFailsOverwrite PASSED [ 50%]
+ganga/GangaCore/test/GPI/Mergers/TestSmartMerger.py::TestSmartMerger::testActualMergeJob PASSED [ 51%]
+ganga/GangaCore/test/GPI/Mergers/TestSmartMerger.py::TestSmartMerger::testNoFilesSpecifiedAllSame PASSED [ 51%]
+ganga/GangaCore/test/GPI/Mergers/TestSmartMerger.py::TestSmartMerger::testNoFilesSpecifiedNoOverlap PASSED [ 51%]
+ganga/GangaCore/test/GPI/Mergers/TestSmartMerger.py::TestSmartMerger::testNoFilesSpecifiedSomeOverlap PASSED [ 52%]
+ganga/GangaCore/test/GPI/Mergers/TestStdOut.py::TestStdOut::testCanSetStdOutMerge PASSED [ 52%]
+ganga/GangaCore/test/GPI/Mergers/TestStructure.py::TestStructure::testOutputEqualsInput PASSED [ 52%]
+ganga/GangaCore/test/GPI/Mergers/TestStructure.py::TestStructure::testStructureCreated PASSED [ 53%]
+ganga/GangaCore/test/GPI/Mergers/TestStructure.py::TestStructure::testStructureOfMerger PASSED [ 53%]
+ganga/GangaCore/test/GPI/Monitoring/TestAutostartMonitoring.py::TestAutostartMonitoring::test_a_JobConstruction PASSED [ 53%]
+ganga/GangaCore/test/GPI/Monitoring/TestMonitoring.py::TestMonitoring::test_a_JobConstruction PASSED [ 54%]
+ganga/GangaCore/test/GPI/Monitoring/TestMonitoring.py::TestMonitoring::test_b_EnableMonitoring PASSED [ 54%]
+ganga/GangaCore/test/GPI/Monitoring/TestMonitoring.py::TestMonitoring::test_c_disableMonitoring PASSED [ 54%]
+ganga/GangaCore/test/GPI/Monitoring/TestMonitoring.py::TestMonitoring::test_d_anotherNewJob PASSED [ 55%]
+ganga/GangaCore/test/GPI/Monitoring/TestMonitoring.py::TestMonitoring::test_e_reEnableMon PASSED [ 55%]
+ganga/GangaCore/test/GPI/Monitoring/TestMonitoring.py::TestMonitoring::test_f_reallyDisabled PASSED [ 55%]
+ganga/GangaCore/test/GPI/Monitoring/TestRegistryExport.py::TestRegistryExport::test_0_testRegistryAsserts PASSED [ 56%]
+ganga/GangaCore/test/GPI/Notebook/Test_Notebook.py::TestNotebook::testAssign PASSED [ 56%]
+ganga/GangaCore/test/GPI/Notebook/Test_Notebook.py::TestNotebook::testPrepareCycle PASSED [ 56%]
+ganga/GangaCore/test/GPI/Notebook/Test_Notebook.py::TestNotebook::testRun PASSED [ 57%]
+ganga/GangaCore/test/GPI/Parallel/TestQueuedSJSubmit.py::TestQueuedSJSubmit::test_a_TestNumThreads PASSED [ 57%]
+ganga/GangaCore/test/GPI/Parallel/TestQueuedSJSubmit.py::TestQueuedSJSubmit::test_b_SetupJobs PASSED [ 57%]
+ganga/GangaCore/test/GPI/Parallel/TestQueuedSJSubmit.py::TestQueuedSJSubmit::test_c_QueueSubmits PASSED [ 58%]
+ganga/GangaCore/test/GPI/Parallel/TestQueuedSJSubmit.py::TestQueuedSJSubmit::test_d_Finished PASSED [ 58%]
+ganga/GangaCore/test/GPI/Parallel/TestQueuedSubmit.py::TestQueuedSubmit::test_a_TestNumThreads PASSED [ 58%]
+ganga/GangaCore/test/GPI/Parallel/TestQueuedSubmit.py::TestQueuedSubmit::test_b_SetupJobs PASSED [ 59%]
+ganga/GangaCore/test/GPI/Parallel/TestQueuedSubmit.py::TestQueuedSubmit::test_c_QueueSubmits PASSED [ 59%]
+ganga/GangaCore/test/GPI/Parallel/TestQueuedSubmit.py::TestQueuedSubmit::test_d_Finished PASSED [ 59%]
+ganga/GangaCore/test/GPI/Parser/TestParser.py::TestParser::test_AddRemove PASSED [ 60%]
+ganga/GangaCore/test/GPI/Parser/TestParser.py::TestParser::test_AddSubmitRemove PASSED [ 60%]
+ganga/GangaCore/test/GPI/Parser/TestParser.py::TestParser::test_Jobs PASSED [ 60%]
+ganga/GangaCore/test/GPI/Parser/TestParser.py::TestParser::test_OptionsOptions PASSED [ 61%]
+ganga/GangaCore/test/GPI/Parser/TestParser.py::TestParser::test_heavilyNested PASSED [ 61%]
+ganga/GangaCore/test/GPI/Parser/TestSelect.py::TestSelect::test_a_JobConstruction PASSED [ 61%]
+ganga/GangaCore/test/GPI/Parser/TestSelect.py::TestSelect::test_b_SelectTests PASSED [ 62%]
+ganga/GangaCore/test/GPI/Parser/TestSelect.py::TestSelect::test_c_SelectSJTests PASSED [ 62%]
+ganga/GangaCore/test/GPI/Tasks/TestCoreTasks.py::TestCoreTasks::test_a_TaskCreation PASSED [ 62%]
+ganga/GangaCore/test/GPI/Tasks/TestCoreTasks.py::TestCoreTasks::test_b_TaskPersistency PASSED [ 63%]
+ganga/GangaCore/test/GPI/Tasks/TestCoreTasks.py::TestCoreTasks::test_c_TaskRunning PASSED [ 63%]
+ganga/GangaCore/test/GPI/Tasks/TestCoreTasks.py::TestCoreTasks::test_d_TaskStillRunning PASSED [ 63%]
+ganga/GangaCore/test/GPI/Tasks/TestCoreTasks.py::TestCoreTasks::test_e_CreateManyTasks PASSED [ 64%]
+ganga/GangaCore/test/GPI/Tasks/TestCoreTasks.py::TestCoreTasks::test_f_CheckAccessToManyTasks PASSED [ 64%]
+ganga/GangaCore/test/GPI/TestAddConfigForTest.py::test_add_config_1 PASSED [ 64%]
+ganga/GangaCore/test/GPI/TestAddConfigForTest.py::test_add_config_2 PASSED [ 65%]
+ganga/GangaCore/test/GPI/TestAddConfigForTest.py::test_add_config_3 PASSED [ 65%]
+ganga/GangaCore/test/GPI/TestArgSplitter.py::TestArgSplitter::testArgSplitter PASSED [ 65%]
+ganga/GangaCore/test/GPI/TestExceptions.py::test_all_exceptions PASSED   [ 66%]
+ganga/GangaCore/test/GPI/TestFolders.py::TestFolders::test_addremove PASSED [ 66%]
+ganga/GangaCore/test/GPI/TestFolders.py::TestFolders::test_clean PASSED  [ 67%]
+ganga/GangaCore/test/GPI/TestFolders.py::TestFolders::test_copyTree PASSED [ 67%]
+ganga/GangaCore/test/GPI/TestFolders.py::TestFolders::test_directory PASSED [ 67%]
+ganga/GangaCore/test/GPI/TestFolders.py::TestFolders::test_faults PASSED [ 68%]
+ganga/GangaCore/test/GPI/TestFolders.py::TestFolders::test_find PASSED   [ 68%]
+ganga/GangaCore/test/GPI/TestFolders.py::TestFolders::test_find_job PASSED [ 68%]
+ganga/GangaCore/test/GPI/TestGangaTutorial.py::TestGangaTutorial::test_ganga_tutorial PASSED [ 69%]
+ganga/GangaCore/test/GPI/TestGangaTutorial.py::TestGangaTutorial::test_ganga_tutorial_subjobs PASSED [ 69%]
+ganga/GangaCore/test/GPI/TestInteractive.py::TestInteractiveJobOutput::testInteractiveJobOutput PASSED [ 69%]
+ganga/GangaCore/test/GPI/TestJob.py::test_job_create PASSED              [ 70%]
+ganga/GangaCore/test/GPI/TestJob.py::test_job_kill PASSED                [ 70%]
+ganga/GangaCore/test/GPI/TestJob.py::test_job_submit PASSED              [ 70%]
+ganga/GangaCore/test/GPI/TestJob.py::test_job_completed PASSED           [ 71%]
+ganga/GangaCore/test/GPI/TestJob.py::test_job_assignment PASSED          [ 71%]
+ganga/GangaCore/test/GPI/TestJob.py::test_job_copy PASSED                [ 71%]
+ganga/GangaCore/test/GPI/TestJob.py::test_job_equality PASSED            [ 72%]
+ganga/GangaCore/test/GPI/TestJob.py::test_job_naming_iteration PASSED    [ 72%]
+ganga/GangaCore/test/GPI/TestJobTemplates.py::test_jobTemplate PASSED    [ 72%]
+ganga/GangaCore/test/GPI/TestLocalCleanenv.py::TestLocalCleanenv::testLocalCleanenv PASSED [ 73%]
+ganga/GangaCore/test/GPI/TestLogger.py::test_logging PASSED              [ 73%]
+ganga/GangaCore/test/GPI/TestLogger.py::test_message_caching PASSED      [ 73%]
+ganga/GangaCore/test/GPI/TestPersistency.py::test_export PASSED          [ 74%]
+ganga/GangaCore/test/GPI/TestPersistency.py::test_roundtrip PASSED       [ 74%]
+ganga/GangaCore/test/GPI/TestReport.py::TestReport::test_report PASSED   [ 74%]
+ganga/GangaCore/test/GPI/TestRunfile.py::TestRunfile::test PASSED        [ 75%]
+ganga/GangaCore/test/GPI/TestSJSubmit.py::TestSJSubmit::test_a_JobSubmission PASSED [ 75%]
+ganga/GangaCore/test/GPI/TestSJSubmit.py::TestSJSubmit::test_b_SJCompleted PASSED [ 75%]
+ganga/GangaCore/test/GPI/TestSJSubmit.py::TestSJSubmit::test_c_SJResubmit_FailRequired PASSED [ 76%]
+ganga/GangaCore/test/GPI/TestSJSubmit.py::TestSJSubmit::test_d_SJResubmit_FailNotRequired PASSED [ 76%]
+ganga/GangaCore/test/GPI/TestSJSubmit.py::TestSJSubmit::test_e_testInMemory PASSED [ 76%]
+ganga/GangaCore/test/GPI/TestSJSubmit.py::TestSJSubmit::test_f_testResplit PASSED [ 77%]
+ganga/GangaCore/test/GPI/TestSetRegistry.py::TestSetRegistry::test_box PASSED [ 77%]
+ganga/GangaCore/test/GPI/TestSetRegistry.py::TestSetRegistry::test_job_create PASSED [ 77%]
+ganga/GangaCore/test/GPI/TestShared.py::TestShared::test_A_Construction PASSED [ 78%]
+ganga/GangaCore/test/GPI/TestShared.py::TestShared::test_B_Persistency PASSED [ 78%]
+ganga/GangaCore/test/GPI/TestShared.py::TestShared::test_C_Unprepare PASSED [ 78%]
+ganga/GangaCore/test/GPI/TestShared.py::TestShared::test_D_Cleanup PASSED [ 79%]
+ganga/GangaCore/test/GPI/TestShared.py::TestShared::test_E_increment PASSED [ 79%]
+ganga/GangaCore/test/GPI/TestShared.py::TestShared::test_F_decrement PASSED [ 79%]
+ganga/GangaCore/test/GPI/TestSlices.py::test_slices_operations PASSED    [ 80%]
+ganga/GangaCore/test/GPI/TestSlices.py::test_slice_copy PASSED           [ 80%]
+ganga/GangaCore/test/GPI/TestSlices.py::test_ids_in_slice PASSED         [ 80%]
+ganga/GangaCore/test/GPI/TestSlices.py::test_slice_select_attributes PASSED [ 81%]
+ganga/GangaCore/test/GPI/TestSplitter.py::test_splitter_exception PASSED [ 81%]
+ganga/GangaCore/test/GPI/TestSplitter.py::test_subjob_app_config_fail PASSED [ 81%]
+ganga/GangaCore/test/GPI/TestStartUp.py::testStartUp PASSED              [ 82%]
+ganga/GangaCore/test/GPI/TestStartUp.py::testShutdown PASSED             [ 82%]
+ganga/GangaCore/test/GPI/TestSubjobs.py::TestSubjobs::testKilling PASSED [ 82%]
+ganga/GangaCore/test/GPI/TestSubjobs.py::TestSubjobs::testLargeJobSubmission PASSED [ 83%]
+ganga/GangaCore/test/GPI/TestSubjobs.py::TestSubjobs::testParallelSubJobs PASSED [ 83%]
+ganga/GangaCore/test/GPI/TestSubjobs.py::TestSubjobs::testSetParentOnLoad PASSED [ 84%]
+ganga/GangaCore/test/GPI/TestTimeStamps.py::test_basic_timestamps_local PASSED [ 84%]
+ganga/GangaCore/test/GPI/TestTimeStamps.py::test_duration_local PASSED   [ 84%]
+ganga/GangaCore/test/GPI/TestTimeStamps.py::test_basic_timestamps_copy_local PASSED [ 85%]
+ganga/GangaCore/test/GPI/TestTimeStamps.py::test_statetime_local PASSED  [ 85%]
+ganga/GangaCore/test/GPI/TestTimeStamps.py::test_timestamp_details_local PASSED [ 85%]
+ganga/GangaCore/test/GPI/TestTimeStamps.py::test_subjobs_stamporder_local PASSED [ 86%]
+ganga/GangaCore/test/GPI/TestTimeStamps.py::test_new_subjob_not_overwrite_local PASSED [ 86%]
+ganga/GangaCore/test/GPI/TutorialTests.py::TutorialTests::test_a_InstallAndBasicUsage PASSED [ 86%]
+ganga/GangaCore/test/GPI/TutorialTests.py::TutorialTests::test_b_Configuration PASSED [ 87%]
+ganga/GangaCore/test/GPI/TutorialTests.py::TutorialTests::test_c_JobManipulation PASSED [ 87%]
+ganga/GangaCore/test/GPI/TutorialTests.py::TutorialTests::test_d_RunningExecutables PASSED [ 87%]
+ganga/GangaCore/test/GPI/TutorialTests.py::TutorialTests::test_e_UsingDifferentBackends PASSED [ 88%]
+ganga/GangaCore/test/GPI/TutorialTests.py::TutorialTests::test_f_InputAndOutputData PASSED [ 88%]
+ganga/GangaCore/test/GPI/TutorialTests.py::TutorialTests::test_g_Splitters PASSED [ 88%]
+ganga/GangaCore/test/GPI/TutorialTests.py::TutorialTests::test_h_PostProcessors PASSED [ 89%]
+ganga/GangaCore/test/GPI/TutorialTests.py::TutorialTests::test_i_MiscellaneousFunctionality PASSED [ 89%]
+ganga/GangaCore/test/GPI/TutorialTests.py::TutorialTests::test_j_Queues PASSED [ 89%]
+ganga/GangaCore/test/GPI/TutorialTests.py::TutorialTests::test_k_Tasks PASSED [ 90%]
+ganga/GangaCore/test/GPI/newXMLTest/TestNestedXMLWorking.py::TestNestedXMLWorking::test_a_JobConstruction PASSED [ 90%]
+ganga/GangaCore/test/GPI/newXMLTest/TestNestedXMLWorking.py::TestNestedXMLWorking::test_b_JobNotLoaded PASSED [ 90%]
+ganga/GangaCore/test/GPI/newXMLTest/TestNestedXMLWorking.py::TestNestedXMLWorking::test_c_JobLoaded PASSED [ 91%]
+ganga/GangaCore/test/GPI/newXMLTest/TestNestedXMLWorking.py::TestNestedXMLWorking::test_d_testXMLContent PASSED [ 91%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLCorruption.py::TestSJXMLCorruption::test_a_JobConstruction PASSED [ 91%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLCorruption.py::TestSJXMLCorruption::test_b_TestRemoveSJXML PASSED [ 92%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLCorruption.py::TestSJXMLCorruption::test_c_TestBackupLoad PASSED [ 92%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLCorruption.py::TestSJXMLCorruption::test_d_TestCorruptXML PASSED [ 92%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLCorruption.py::TestSJXMLCorruption::test_e_TestCorruptLoad PASSED [ 93%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLGenAndLoad.py::TestSJXMLGenAndLoad::test_a_JobConstruction PASSED [ 93%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLGenAndLoad.py::TestSJXMLGenAndLoad::test_b_JobXMLExists PASSED [ 93%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLGenAndLoad.py::TestSJXMLGenAndLoad::test_c_XMLAutoUpdated PASSED [ 94%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLGenAndLoad.py::TestSJXMLGenAndLoad::test_d_XMLUpdated PASSED [ 94%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLGenAndLoad.py::TestSJXMLGenAndLoad::test_e_SubJobXMLExists PASSED [ 94%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLGenAndLoad.py::TestSJXMLGenAndLoad::test_f_testXMLContent PASSED [ 95%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLGenAndLoad.py::TestSJXMLGenAndLoad::test_g_testSJXMLContent PASSED [ 95%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLGenAndLoad.py::TestSJXMLGenAndLoad::test_h_testXMLIndex PASSED [ 95%]
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLGenAndLoad.py::TestSJXMLGenAndLoad::test_i_testSJXMLIndex PASSED [ 96%]
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLCorruption.py::TestXMLCorruption::test_a_JobConstruction PASSED [ 96%]
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLCorruption.py::TestXMLCorruption::test_b_TestRemoveXML PASSED [ 96%]
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLCorruption.py::TestXMLCorruption::test_c_TestBackupLoad PASSED [ 97%]
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLCorruption.py::TestXMLCorruption::test_d_TestCorruptXML PASSED [ 97%]
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLCorruption.py::TestXMLCorruption::test_e_TestCorruptLoad PASSED [ 97%]
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLGenAndLoad.py::TestXMLGenAndLoad::test_a_JobConstruction PASSED [ 98%]
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLGenAndLoad.py::TestXMLGenAndLoad::test_b_JobXMLExists PASSED [ 98%]
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLGenAndLoad.py::TestXMLGenAndLoad::test_c_XMLAutoUpdated PASSED [ 98%]
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLGenAndLoad.py::TestXMLGenAndLoad::test_d_XMLUpdated PASSED [ 99%]
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLGenAndLoad.py::TestXMLGenAndLoad::test_e_testXMLContent PASSED [ 99%]
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLGenAndLoad.py::TestXMLGenAndLoad::test_f_testXMLIndex PASSED [100%]
+
+=============================== warnings summary ===============================
+ganga/GangaCore/test/GPI/Bugs/TestJIRA1961.py: 27 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah10006.py: 33 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah10016.py: 33 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah10064.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah13404.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah13406.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah13459.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah13685.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah13690.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah13979.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah14436.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah14799.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah15630.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah15771.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah17080.py: 33 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah18215.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah18272.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah19059.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah19123.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah20545.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah28511.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah31691.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah32342.py: 33 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah33303.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah43249.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah44116.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah47814.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah74531.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah76973.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah77962.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah8009.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah8111.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah8529.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah8534.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah87262.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah88651.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9007.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9008.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9120.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9289.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah96158.py: 22 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9713.py: 33 warnings
+ganga/GangaCore/test/GPI/Bugs/TestSavannah9779.py: 44 warnings
+ganga/GangaCore/test/GPI/Checkers/TestCustomChecker.py: 33 warnings
+ganga/GangaCore/test/GPI/Checkers/TestFileChecker.py: 33 warnings
+ganga/GangaCore/test/GPI/Config/TestConfig.py: 22 warnings
+ganga/GangaCore/test/GPI/FileTests/TestLocalFileClient.py: 88 warnings
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageClient.py: 88 warnings
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageGetPut.py: 88 warnings
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageInput.py: 66 warnings
+ganga/GangaCore/test/GPI/FileTests/TestMassStorageWN.py: 198 warnings
+ganga/GangaCore/test/GPI/FileTests/TestSJIDName.py: 55 warnings
+ganga/GangaCore/test/GPI/GangaList/TestCopy.py: 33 warnings
+ganga/GangaCore/test/GPI/GangaList/TestMutableMethods.py: 198 warnings
+ganga/GangaCore/test/GPI/GangaList/TestNestedLists.py: 77 warnings
+ganga/GangaCore/test/GPI/Internals/TestRegistry.py: 33 warnings
+ganga/GangaCore/test/GPI/Internals/TestRepo.py: 33 warnings
+ganga/GangaCore/test/GPI/Loading/TestLazyLoading.py: 55 warnings
+ganga/GangaCore/test/GPI/Loading/TestLazyLoadingManyJobs.py: 55 warnings
+ganga/GangaCore/test/GPI/Loading/TestLazyLoadingSubjobs.py: 55 warnings
+ganga/GangaCore/test/GPI/Mergers/TestCustomMerger.py: 33 warnings
+ganga/GangaCore/test/GPI/Mergers/TestMergeFailures.py: 66 warnings
+ganga/GangaCore/test/GPI/Mergers/TestSmartMerger.py: 55 warnings
+ganga/GangaCore/test/GPI/Mergers/TestStdOut.py: 22 warnings
+ganga/GangaCore/test/GPI/Mergers/TestStructure.py: 44 warnings
+ganga/GangaCore/test/GPI/Monitoring/TestAutostartMonitoring.py: 22 warnings
+ganga/GangaCore/test/GPI/Monitoring/TestMonitoring.py: 77 warnings
+ganga/GangaCore/test/GPI/Monitoring/TestRegistryExport.py: 22 warnings
+ganga/GangaCore/test/GPI/Notebook/Test_Notebook.py: 44 warnings
+ganga/GangaCore/test/GPI/Parallel/TestQueuedSJSubmit.py: 60 warnings
+ganga/GangaCore/test/GPI/Parallel/TestQueuedSubmit.py: 100 warnings
+ganga/GangaCore/test/GPI/Parser/TestParser.py: 66 warnings
+ganga/GangaCore/test/GPI/Parser/TestSelect.py: 44 warnings
+ganga/GangaCore/test/GPI/Tasks/TestCoreTasks.py: 77 warnings
+ganga/GangaCore/test/GPI/TestAddConfigForTest.py: 33 warnings
+ganga/GangaCore/test/GPI/TestArgSplitter.py: 22 warnings
+ganga/GangaCore/test/GPI/TestExceptions.py: 11 warnings
+ganga/GangaCore/test/GPI/TestFolders.py: 88 warnings
+ganga/GangaCore/test/GPI/TestGangaTutorial.py: 33 warnings
+ganga/GangaCore/test/GPI/TestInteractive.py: 22 warnings
+ganga/GangaCore/test/GPI/TestJob.py: 88 warnings
+ganga/GangaCore/test/GPI/TestJobTemplates.py: 11 warnings
+ganga/GangaCore/test/GPI/TestLocalCleanenv.py: 22 warnings
+ganga/GangaCore/test/GPI/TestLogger.py: 23 warnings
+ganga/GangaCore/test/GPI/TestPersistency.py: 22 warnings
+ganga/GangaCore/test/GPI/TestReport.py: 22 warnings
+ganga/GangaCore/test/GPI/TestRunfile.py: 22 warnings
+ganga/GangaCore/test/GPI/TestSJSubmit.py: 77 warnings
+ganga/GangaCore/test/GPI/TestSetRegistry.py: 33 warnings
+ganga/GangaCore/test/GPI/TestShared.py: 77 warnings
+ganga/GangaCore/test/GPI/TestSlices.py: 44 warnings
+ganga/GangaCore/test/GPI/TestSplitter.py: 22 warnings
+ganga/GangaCore/test/GPI/TestStartUp.py: 16 warnings
+ganga/GangaCore/test/GPI/TestSubjobs.py: 55 warnings
+ganga/GangaCore/test/GPI/TestTimeStamps.py: 77 warnings
+ganga/GangaCore/test/GPI/TutorialTests.py: 132 warnings
+ganga/GangaCore/test/GPI/newXMLTest/TestNestedXMLWorking.py: 55 warnings
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLCorruption.py: 66 warnings
+ganga/GangaCore/test/GPI/newXMLTest/TestSJXMLGenAndLoad.py: 110 warnings
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLCorruption.py: 66 warnings
+ganga/GangaCore/test/GPI/newXMLTest/TestXMLGenAndLoad.py: 77 warnings
+  /Users/wunna/Desktop/ganga/ganga/GangaCore/Core/GangaThread/GangaThread.py:27: DeprecationWarning: setDaemon() is deprecated, set the daemon attribute instead
+    self.setDaemon(True)
+
+ganga/GangaCore/test/GPI/Bugs/TestJIRA1961.py::test_unprepareTrue
+ganga/GangaCore/test/GPI/Bugs/TestJIRA1961.py::test_unprepareTrue
+ganga/GangaCore/test/GPI/Bugs/TestJIRA1961.py::test_unprepareTrue
+ganga/GangaCore/test/GPI/Bugs/TestJIRA1961.py::test_unprepareTrue
+ganga/GangaCore/test/GPI/Bugs/TestJIRA1961.py::test_unprepareTrue
+  /Users/wunna/Desktop/ganga/ganga/GangaCore/Core/MonitoringComponent/Local_GangaMC_Service.py:1353: DeprecationWarning: getName() is deprecated, get the name attribute instead
+    status = status + "  " + worker.getName() + ":\n"
+
+ganga/GangaCore/test/GPI/Bugs/TestSavannah10006.py::TestSavannah10006::test_pass1
+  /opt/anaconda3/envs/ganga311/lib/python3.11/unittest/case.py:678: DeprecationWarning: It is deprecated to return a value that is not None from a test case (<bound method TestSavannah10006.test_pass1 of <GPI.Bugs.TestSavannah10006.TestSavannah10006 testMethod=test_pass1>>)
+    return self.run(*args, **kwds)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========== 293 passed, 1 skipped, 4302 warnings in 1077.07s (0:17:57) ==========
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/weakref.py", line 666, in _exitfunc
+    f()
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/weakref.py", line 590, in __call__
+    return info.func(*info.args, **(info.kwargs or {}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/site-packages/aiofile/aio.py", line 402, in _release_context
+    context.close()
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/site-packages/caio/asyncio_base.py", line 69, in close
+    raise RuntimeError("cannot close context with outstanding filesystem operations")
+RuntimeError: cannot close context with outstanding filesystem operations
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/weakref.py", line 666, in _exitfunc
+    f()
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/weakref.py", line 590, in __call__
+    return info.func(*info.args, **(info.kwargs or {}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/site-packages/aiofile/aio.py", line 402, in _release_context
+    context.close()
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/site-packages/caio/asyncio_base.py", line 69, in close
+    raise RuntimeError("cannot close context with outstanding filesystem operations")
+RuntimeError: cannot close context with outstanding filesystem operations
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/weakref.py", line 666, in _exitfunc
+    f()
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/weakref.py", line 590, in __call__
+    return info.func(*info.args, **(info.kwargs or {}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/site-packages/aiofile/aio.py", line 402, in _release_context
+    context.close()
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/site-packages/caio/asyncio_base.py", line 69, in close
+    raise RuntimeError("cannot close context with outstanding filesystem operations")
+RuntimeError: cannot close context with outstanding filesystem operations
+--- Logging error ---
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+ValueError: I/O operation on closed file.
+Call stack:
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 46, in _protected_ganga_exitfuncs
+    _unprotected_ganga_exitfuncs()
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 113, in _unprotected_ganga_exitfuncs
+    logger.info("Stopping Job processing before shutting down Repositories")
+Message: 'Stopping Job processing before shutting down Repositories'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+ValueError: I/O operation on closed file.
+Call stack:
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 46, in _protected_ganga_exitfuncs
+    _unprotected_ganga_exitfuncs()
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 120, in _unprotected_ganga_exitfuncs
+    logger.info("Shutting Down Ganga Repositories")
+Message: 'Shutting Down Ganga Repositories'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+ValueError: I/O operation on closed file.
+Call stack:
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 46, in _protected_ganga_exitfuncs
+    _unprotected_ganga_exitfuncs()
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 121, in _unprotected_ganga_exitfuncs
+    Repository_runtime.shutdown()
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Runtime/Repository_runtime.py", line 181, in shutdown
+    logger.info('Registry Shutdown')
+Message: 'Registry Shutdown'
+Arguments: ()
