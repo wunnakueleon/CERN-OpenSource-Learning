@@ -1,0 +1,217 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /opt/anaconda3/envs/ganga311/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/wunna/Desktop/ganga
+configfile: setup.cfg
+plugins: platformdirs-4.16.0, pylint-0.21.0, cov-7.1.0, mock-3.17.0
+collecting ... collected 151 items
+
+ganga/GangaCore/test/Unit/Credentials/TestCredentialInfo.py::Unit.Credentials.TestCredentialInfo.FakeShell PASSED [  0%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialInfo.py::test_plain_construct PASSED [  1%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialInfo.py::test_construct PASSED [  1%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialInfo.py::test_default_location PASSED [  2%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialInfo.py::test_location PASSED [  3%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialInfo.py::test_create PASSED [  3%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialInfo.py::test_is_valid PASSED [  4%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialRequirement.py::test_encoded PASSED [  5%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialRequirement.py::test_str PASSED [  5%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialRequirement.py::test_repr PASSED [  6%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialRequirement.py::test_hash PASSED [  7%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialRequirement.py::test_eq PASSED [  7%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialStore.py::test_get_missing_credential PASSED [  8%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialStore.py::test_create_remove PASSED [  9%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialStore.py::test_get PASSED [  9%]
+ganga/GangaCore/test/Unit/Credentials/TestCredentialStore.py::test_len PASSED [ 10%]
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_get_googlefile PASSED [ 11%]
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_put_googlefile PASSED [ 11%]
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_remove_googlefile_permanent PASSED [ 12%]
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_remove_googlefile_to_trash PASSED [ 13%]
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_restore_googlefile_from_trash PASSED [ 13%]
+ganga/GangaCore/test/Unit/Files/TestLocalFile.py::TestLocalFile::test_get_local_filename_list PASSED [ 14%]
+ganga/GangaCore/test/Unit/Files/TestLocalFile.py::TestLocalFile::test_put_localfile PASSED [ 15%]
+ganga/GangaCore/test/Unit/Files/TestLocalFile.py::TestLocalFile::test_remove_localfile PASSED [ 15%]
+ganga/GangaCore/test/Unit/Files/TestMassStorageFile.py::TestMassStorageFile::test_put_mass_storage_file PASSED [ 16%]
+ganga/GangaCore/test/Unit/Files/TestMassStorageFile.py::TestMassStorageFile::test_remove_mass_storage_file PASSED [ 17%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testCmpEqual PASSED [ 17%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testCmpList PASSED [ 18%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testCmpOrder PASSED [ 19%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testCmpOrderSubdir PASSED [ 19%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testEqualityName PASSED [ 20%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testEqualityNameInvert PASSED [ 21%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testEqualitySubDir PASSED [ 21%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testHash PASSED [ 22%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testHashNotEqual PASSED [ 23%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testIAdd PASSED [ 23%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testIAddProxy PASSED [ 24%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testIMul PASSED [ 25%]
+ganga/GangaCore/test/Unit/GangaList/TFile/TestTFile.py::TestTFile::testIMulProxy PASSED [ 25%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testAdd PASSED [ 26%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testAddMixed PASSED [ 27%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testAddMixed2 PASSED [ 27%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testAddStr PASSED [ 28%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testAllListMethodsExported PASSED [ 29%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testAppend PASSED [ 29%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testCmp PASSED [ 30%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testContains PASSED [ 31%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testDelItem PASSED [ 31%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testEq PASSED [ 32%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testExtend PASSED [ 33%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testGE PASSED [ 33%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testGT PASSED [ 34%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testGetItem PASSED [ 35%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testGetSlice PASSED [ 35%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testHash PASSED [ 36%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testIAdd PASSED [ 37%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testIAddMixed PASSED [ 37%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testIAddSlice PASSED [ 38%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testIMul PASSED [ 39%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testIMulSlice PASSED [ 39%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testIdentity PASSED [ 40%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testIndex PASSED [ 41%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testInsert PASSED [ 41%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testIter PASSED [ 42%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testLE PASSED [ 43%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testLT PASSED [ 43%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testLen PASSED [ 44%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testMul PASSED [ 45%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testNE PASSED [ 45%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testNonZero PASSED [ 46%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testNq PASSED [ 47%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testPop PASSED [ 47%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testRMul PASSED [ 48%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testRemove PASSED [ 49%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testReversed PASSED [ 49%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testSetItem PASSED [ 50%]
+ganga/GangaCore/test/Unit/GangaList/TestGangaList.py::TestGangaList::testSetSliceProxyList PASSED [ 50%]
+ganga/GangaCore/test/Unit/Notebook/TestNotebook.py::TestNotebook::testFindTemplate PASSED [ 51%]
+ganga/GangaCore/test/Unit/Notebook/TestNotebook.py::TestNotebook::testWrapper PASSED [ 52%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::testClone PASSED [ 52%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::testCopy PASSED [ 53%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::testCopyFrom PASSED [ 54%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::testGetJobObject PASSED [ 54%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::testPrintSummaryTree PASSED [ 55%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::testPrintTree PASSED [ 56%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::test__eq__ PASSED [ 56%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::test__ne__ PASSED [ 57%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::test_attribute_filter__set__ PASSED [ 58%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::test_declared_property PASSED [ 58%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::test_getRegistryID PASSED [ 59%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::test_getSessionLock PASSED [ 60%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::test_readonly PASSED [ 60%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::test_releaseSessionLock PASSED [ 61%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::test_setDirty PASSED [ 62%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::test_setFlushed PASSED [ 62%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestGangaObject::test_setRegistry PASSED [ 63%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestObjectMetaclass::testObjectMetaclass PASSED [ 64%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestThreadSafeGangaObject::test_coarse_locks PASSED [ 64%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestThreadSafeGangaObject::test_read_write PASSED [ 65%]
+ganga/GangaCore/test/Unit/TestGangaObject.py::TestThreadSafeGangaObject::test_read_write_parent PASSED [ 66%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_assign PASSED    [ 66%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_call_nonproxied_method PASSED [ 67%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_call_proxy_method PASSED [ 68%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_default PASSED   [ 68%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_dict_attributes PASSED [ 69%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_get_nonexistent PASSED [ 70%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_isProxy PASSED   [ 70%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_isType PASSED    [ 71%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_make_proxy_proxy PASSED [ 72%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_proxy_layer_function PASSED [ 72%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_set_nonexistant PASSED [ 73%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_set_wrong_type PASSED [ 74%]
+ganga/GangaCore/test/Unit/TestProxy.py::TestProxy::test_stripProxy PASSED [ 74%]
+ganga/GangaCore/test/Unit/TestSafeSave.py::test_safe_save_threadcalls PASSED [ 75%]
+ganga/GangaCore/test/Unit/TestSchema.py::TestVersion::test_different PASSED [ 76%]
+ganga/GangaCore/test/Unit/TestSchema.py::TestVersion::test_equal PASSED  [ 76%]
+ganga/GangaCore/test/Unit/TestSchema.py::TestSchema::test_category_name PASSED [ 77%]
+ganga/GangaCore/test/Unit/TestSchema.py::TestSchema::test_get_non_existant PASSED [ 78%]
+ganga/GangaCore/test/Unit/TestSchema.py::TestSchema::test_implied PASSED [ 78%]
+ganga/GangaCore/test/Unit/TestSchema.py::TestSchema::test_item_attributes PASSED [ 79%]
+ganga/GangaCore/test/Unit/TestSchema.py::TestSchema::test_item_types PASSED [ 80%]
+ganga/GangaCore/test/Unit/TestSchema.py::TestSchema::test_items_list PASSED [ 80%]
+ganga/GangaCore/test/Unit/Utility/TestDeprecationDecorators.py::TestDeprecationDecorators::test_deprecation_deadline_with_deprecated_class PASSED [ 81%]
+ganga/GangaCore/test/Unit/Utility/TestDeprecationDecorators.py::TestDeprecationDecorators::test_deprecation_deadline_with_deprecated_function PASSED [ 82%]
+ganga/GangaCore/test/Unit/Utility/TestDeprecationDecorators.py::TestDeprecationDecorators::test_deprecation_deadline_without_deprecated_decorator PASSED [ 82%]
+ganga/GangaCore/test/Unit/Utility/TestDeprecationDecorators.py::TestDeprecationDecorators::test_full_enable_disable_flow PASSED [ 83%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesExecuteOutput.py::test_output PASSED [ 84%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesExecuteOutput.py::test_execute PASSED [ 84%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesExecuteOutput.py::test_execute_timeouts PASSED [ 85%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesExecuteOutput.py::test_execute_cwd PASSED [ 86%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesExecuteOutput.py::test_execute_output PASSED [ 86%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesExecutePrint.py::test_print PASSED [ 87%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesExecutePrint.py::test_execute PASSED [ 88%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesExecutePrint.py::test_execute_timeouts PASSED [ 88%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesExecutePrint.py::test_execute_cwd PASSED [ 89%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesExecutePrint.py::test_execute_output PASSED [ 90%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesReport.py::TestFeedbackReport::test_report_local PASSED [ 90%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesVirtualizationCheckApptainer.py::TestCheckApptainer::test_checkApptainer_fail PASSED [ 91%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesVirtualizationCheckApptainer.py::TestCheckApptainer::test_checkApptainer_success PASSED [ 92%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesVirtualizationCheckDocker.py::TestCheckDocker::test_checkDocker_fail PASSED [ 92%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesVirtualizationCheckDocker.py::TestCheckDocker::test_checkDocker_success PASSED [ 93%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesVirtualizationCheckSingularity.py::TestCheckSingularity::test_checkSingularity_fail PASSED [ 94%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesVirtualizationCheckSingularity.py::TestCheckSingularity::test_checkSingularity_success PASSED [ 94%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesVirtualizationCheckUDocker.py::TestCheckUDocker::test_checkUDocker_fail PASSED [ 95%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesVirtualizationCheckUDocker.py::TestCheckUDocker::test_checkUDocker_success PASSED [ 96%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesVirtualizationInstallUDocker.py::TestInstallUDocker::test_installUDocker_download_fail PASSED [ 96%]
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesVirtualizationInstallUDocker.py::TestInstallUDocker::test_installUDocker_success PASSED [ 97%]
+ganga/GangaCore/test/Unit/Virtualization/TestVirtualizationDocker.py::TestDocker::test_DockerBareImageArg PASSED [ 98%]
+ganga/GangaCore/test/Unit/Virtualization/TestVirtualizationDocker.py::TestDocker::test_DockerImageArg PASSED [ 98%]
+ganga/GangaCore/test/Unit/Virtualization/TestVirtualizationDocker.py::TestDocker::test_DockerImageArgWithMode PASSED [ 99%]
+ganga/GangaCore/test/Unit/Virtualization/TestVirtualizationDocker.py::TestDocker::test_DockerNoImageArg PASSED [100%]
+
+=============================== warnings summary ===============================
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py: 71 warnings
+ganga/GangaCore/test/Unit/Files/TestLocalFile.py: 44 warnings
+ganga/GangaCore/test/Unit/Files/TestMassStorageFile.py: 33 warnings
+ganga/GangaCore/test/Unit/Utility/TestUtilitiesReport.py: 22 warnings
+ganga/GangaCore/test/Unit/Virtualization/TestVirtualizationDocker.py: 55 warnings
+  /Users/wunna/Desktop/ganga/ganga/GangaCore/Core/GangaThread/GangaThread.py:27: DeprecationWarning: setDaemon() is deprecated, set the daemon attribute instead
+    self.setDaemon(True)
+
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_get_googlefile
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_get_googlefile
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_get_googlefile
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_get_googlefile
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_get_googlefile
+  /Users/wunna/Desktop/ganga/ganga/GangaCore/Core/MonitoringComponent/Local_GangaMC_Service.py:1353: DeprecationWarning: getName() is deprecated, get the name attribute instead
+    status = status + "  " + worker.getName() + ":\n"
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+====================== 151 passed, 230 warnings in 41.00s ======================
+--- Logging error ---
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+ValueError: I/O operation on closed file.
+Call stack:
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 46, in _protected_ganga_exitfuncs
+    _unprotected_ganga_exitfuncs()
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 113, in _unprotected_ganga_exitfuncs
+    logger.info("Stopping Job processing before shutting down Repositories")
+Message: 'Stopping Job processing before shutting down Repositories'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+ValueError: I/O operation on closed file.
+Call stack:
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 46, in _protected_ganga_exitfuncs
+    _unprotected_ganga_exitfuncs()
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 120, in _unprotected_ganga_exitfuncs
+    logger.info("Shutting Down Ganga Repositories")
+Message: 'Shutting Down Ganga Repositories'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+ValueError: I/O operation on closed file.
+Call stack:
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 46, in _protected_ganga_exitfuncs
+    _unprotected_ganga_exitfuncs()
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 121, in _unprotected_ganga_exitfuncs
+    Repository_runtime.shutdown()
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Runtime/Repository_runtime.py", line 181, in shutdown
+    logger.info('Registry Shutdown')
+Message: 'Registry Shutdown'
+Arguments: ()
