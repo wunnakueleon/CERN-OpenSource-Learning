@@ -1,0 +1,67 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /opt/anaconda3/envs/ganga311/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/wunna/Desktop/ganga
+configfile: setup.cfg
+plugins: platformdirs-4.16.0, pylint-0.21.0, cov-7.1.0, mock-3.17.0
+collecting ... collected 5 items
+
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_get_googlefile PASSED [ 20%]
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_put_googlefile PASSED [ 40%]
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_remove_googlefile_permanent PASSED [ 60%]
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_remove_googlefile_to_trash PASSED [ 80%]
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_restore_googlefile_from_trash PASSED [100%]
+
+=============================== warnings summary ===============================
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py: 71 warnings
+  /Users/wunna/Desktop/ganga/ganga/GangaCore/Core/GangaThread/GangaThread.py:27: DeprecationWarning: setDaemon() is deprecated, set the daemon attribute instead
+    self.setDaemon(True)
+
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_get_googlefile
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_get_googlefile
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_get_googlefile
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_get_googlefile
+ganga/GangaCore/test/Unit/Files/TestGoogleFile.py::TestGoogleFile::test_get_googlefile
+  /Users/wunna/Desktop/ganga/ganga/GangaCore/Core/MonitoringComponent/Local_GangaMC_Service.py:1353: DeprecationWarning: getName() is deprecated, get the name attribute instead
+    status = status + "  " + worker.getName() + ":\n"
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 5 passed, 76 warnings in 5.39s ========================
+--- Logging error ---
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+ValueError: I/O operation on closed file.
+Call stack:
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 46, in _protected_ganga_exitfuncs
+    _unprotected_ganga_exitfuncs()
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 113, in _unprotected_ganga_exitfuncs
+    logger.info("Stopping Job processing before shutting down Repositories")
+Message: 'Stopping Job processing before shutting down Repositories'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+ValueError: I/O operation on closed file.
+Call stack:
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 46, in _protected_ganga_exitfuncs
+    _unprotected_ganga_exitfuncs()
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 120, in _unprotected_ganga_exitfuncs
+    logger.info("Shutting Down Ganga Repositories")
+Message: 'Shutting Down Ganga Repositories'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/ganga311/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+ValueError: I/O operation on closed file.
+Call stack:
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 46, in _protected_ganga_exitfuncs
+    _unprotected_ganga_exitfuncs()
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Core/InternalServices/ShutdownManager.py", line 121, in _unprotected_ganga_exitfuncs
+    Repository_runtime.shutdown()
+  File "/Users/wunna/Desktop/ganga/ganga/GangaCore/Runtime/Repository_runtime.py", line 181, in shutdown
+    logger.info('Registry Shutdown')
+Message: 'Registry Shutdown'
+Arguments: ()
